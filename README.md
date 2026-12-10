@@ -75,7 +75,7 @@ The server validates the food, cooking timer, flip state, prepared inventory, sa
 
 ### Run offline verification (optional)
 
-Requires Python 3, `lxml` and a Lua TeX interpreter (`texlua`, `texluac`). From this directory:
+Requires Python 3, `lxml` and a Lua TeX interpreter (`texlua`, `texluac`). `tests/run_offline.py` alone also works with `lua5.4`, `lua` or `luajit`, or with no Lua binary at all after `pip install lupa`; that is how CI runs the 217 rule assertions on every push. From this directory:
 
 ```
 python build_place.py
