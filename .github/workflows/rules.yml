@@ -1,0 +1,17 @@
+name: Vendor rules
+
+# Runs the 217 headless sale-rule assertions on every push and pull request.
+on:
+  push:
+  pull_request:
+
+jobs:
+  rules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install lupa
+      - run: python TUSOK_TAFT_REBUILD/tests/run_offline.py
